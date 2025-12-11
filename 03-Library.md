@@ -58,7 +58,7 @@ Get the value for a given key from the board.
 state = GetBoardState(key: str)
 ```
 
-# 3.1.8 - Print State
+## 3.1.8 - Print State
 
 State to print the passed string.
 

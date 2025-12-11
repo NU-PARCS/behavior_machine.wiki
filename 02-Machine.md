@@ -1,4 +1,4 @@
-Multiple states can be wrapped together in a `Machine` which is used to control the logic for transitions and links between states.
+Multiple states can be wrapped together in a `Machine` which is used to control the logic for transitions and links between states. Machines are also subclasses of states, meaning that they can be combined together as though they are states into a larger machine.
 
 # 2.1 - Instantiation
 

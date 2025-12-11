@@ -2,7 +2,7 @@ States are the basis of the Behavior Machine. All logic is contained in states w
 
 # 1.1 - Initialization
 
-States are initialized using the following and may be passed any other arguments as needed.
+States are initialized using the following and may be passed any other arguments as needed. Names are not required for state instantiation, but can make debugging and clarity of code simpler.
 
 ```python
 from behavior_machine.core import State

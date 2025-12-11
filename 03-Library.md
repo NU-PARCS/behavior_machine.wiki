@@ -70,7 +70,7 @@ state = PrintState(text: str)
 
 Multiple states can be nested together inside a single state to perform different functionalities as inspired by behavior trees.
 
-# 3.2.1 - Parallel State
+## 3.2.1 - Parallel State
 
 State to run multiple states in parallel to each other. This state does not terminate until all states have terminated. The return value of this state is dependent on the return value of its children. If the state as a whole is interrupted, `StateStatus.INTERRUPTED` is returned. If any child ends in an exception `StateStatus.EXCEPTION` is returned. If all states succeed, `StateStatus.SUCCESS` is returned, otherwise `StateStatus.FAILED` is returned.
 
@@ -88,7 +88,7 @@ state3 = State()
 parallel_state = ParallelState([state1, state2, state3], name="parallel_state")
 ```
 
-# 3.2.2 - At Least One State
+## 3.2.2 - At Least One State
 
 At least one state inherits from parallel states to run multiple states in parallel to each other. Unlike parallel states, once any state finishes successfully, the remaining states are all interrupted in the middle of running. Because it inherits from parallel state, flow functions identically to parallel states.
 
@@ -102,7 +102,7 @@ state3 = State()
 atleastone_state = AtLeastOneState([state1, state2, state3], name="atleastone_state")
 ```
 
-# 3.2.3 - Sequential State
+## 3.2.3 - Sequential State
 
 State to execute a number of states sequentially. Each state must return `StateStatus.SUCCESS` so the state knows to transition to the next one. Flow in is passed to the first state and flow out is the flow out from the last state. Intermediate flow is passed between states as normal.
 
@@ -116,7 +116,7 @@ state3 = State()
 sequential_state = SequentialState([state1, state2, state3], name="sequential_state")
 ```
 
-# 3.2.4 - Selector State
+## 3.2.4 - Selector State
 
 Selector state functions inherits from sequential states to run multiple state in sequence. However, unlike the sequential state, the selector state does not run all states but instead runs the states until the first one that returns success and then quits. Flow is identical to sequential state and flow out is the flow out from the last state that is run
 
@@ -130,7 +130,7 @@ state3 = State()
 selector_state = SelectorState([state1, state2, state3], name="selector_state")
 ```
 
-# 3.2.5 - Random Pick State
+## 3.2.5 - Random Pick State
 
 Random pick state randomly runs any of its children and ignores the rest.
 

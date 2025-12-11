@@ -19,7 +19,7 @@ All states are initialized together when they are instantiated.
 
 # 1.2 - Execute
 
-The `execute` function is the defining feature of any State and is required to be implemented by every State. This is where the actual logic of the state occurs and where the information may be set for any subsequent logical flow decisions to be made. This function can perform any task desired and may call additionally defined helper functions as needed. See details about the [board](https://github.com/NU-PARCS/behavior_machine/wiki/02-Machine#21---Board) parameter.
+The `execute` function is the defining feature of any State and is required to be implemented by every State. This is where the actual logic of the state occurs and where the information may be set for any subsequent logical flow decisions to be made. This function can perform any task desired and may call additionally defined helper functions as needed. See details about the [board](https://github.com/NU-PARCS/behavior_machine/wiki/02-Machine#22---Board) parameter.
 
 ```python
 def execute(self, board):
